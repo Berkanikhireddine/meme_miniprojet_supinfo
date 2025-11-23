@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>معرض الميمات - Meme Generator</title>
+    <link rel="stylesheet" href="gallery.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Tajawal:wght@300;400;500;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <header>
+        <h1>معرض الميمات</h1>
+        <nav>
+            <a href="index.html">إنشاء ميم</a>
+            <a href="gallery.html">معرض الميمات</a>
+        </nav>
+    </header>
+
+    <main>
+        <div class="container">
+            <div class="gallery-header">
+                <h2>الميمات المحفوظة</h2>
+                <button id="clearGallery" class="btn danger">مسح المعرض</button>
+            </div>
+            
+            <div id="galleryContainer" class="gallery-grid">
+                <!-- سيتم ملء هذا القسم بالميمات المحفوظة -->
+            </div>
+            
+            <div id="emptyState" class="empty-state">
+                <div class="empty-content">
+                    <span class="empty-icon">🖼️</span>
+                    <h3>لا توجد ميمات محفوظة بعد</h3>
+                    <p>قم بإنشاء بعض الميمات وحفظها في المعرض</p>
+                    <a href="index.html" class="btn primary">إنشاء ميم جديد</a>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <footer>
+        <p>© 2024 مولد الميمات - مشروع قبول PGE3-PGE4</p>
+    </footer>
+
+    <script src="gallery.js"></script>
+</body>
+</html>

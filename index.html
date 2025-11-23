@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>مولد الميمات - Meme Generator</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Tajawal:wght@300;400;500;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <header>
+        <h1>مولد الميمات</h1>
+        <nav>
+            <a href="index.html">إنشاء ميم</a>
+            <a href="gallery.html">معرض الميمات</a>
+        </nav>
+    </header>
+
+    <main>
+        <div class="container">
+            <div class="upload-section">
+                <h2>تحميل صورة</h2>
+                <div class="upload-area" id="uploadArea">
+                    <input type="file" id="imageUpload" accept="image/*" hidden>
+                    <div class="upload-content">
+                        <span class="upload-icon">📁</span>
+                        <p>انقر لتحميل صورة أو اسحبها هنا</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="editor-section">
+                <h2>محرر الميمات</h2>
+                <div class="editor-container">
+                    <div class="canvas-container">
+                        <canvas id="memeCanvas"></canvas>
+                    </div>
+                    
+                    <div class="controls">
+                        <div class="text-controls">
+                            <h3>إضافة نص</h3>
+                            <input type="text" id="topText" placeholder="النص العلوي">
+                            <input type="text" id="bottomText" placeholder="النص السفلي">
+                            
+                            <div class="style-controls">
+                                <label>لون النص:</label>
+                                <input type="color" id="textColor" value="#ffffff">
+                                
+                                <label>حجم الخط:</label>
+                                <input type="range" id="fontSize" min="10" max="100" value="40">
+                                
+                                <label>عائلة الخط:</label>
+                                <select id="fontFamily">
+                                    <option value="Impact">Impact</option>
+                                    <option value="Arial">Arial</option>
+                                    <option value="Tahoma">Tahoma</option>
+                                    <option value="Georgia">Georgia</option>
+                                </select>
+                            </div>
+                        </div>
+                        
+                        <div class="action-buttons">
+                            <button id="generateBtn" class="btn primary">إنشاء الميم</button>
+                            <button id="downloadBtn" class="btn secondary">تحميل الميم</button>
+                            <button id="shareBtn" class="btn tertiary">مشاركة</button>
+                            <button id="saveBtn" class="btn secondary">حفظ في المعرض</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <footer>
+        <p>© 2024 مولد الميمات - مشروع قبول PGE3-PGE4</p>
+    </footer>
+
+    <div id="shareModal" class="modal">
+        <div class="modal-content">
+            <span class="close">&times;</span>
+            <h3>مشاركة الميم</h3>
+            <div class="share-buttons">
+                <button class="share-btn facebook">فيسبوك</button>
+                <button class="share-btn twitter">تويتر</button>
+                <button class="share-btn whatsapp">واتساب</button>
+                <button class="share-btn copy">نسخ الرابط</button>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
